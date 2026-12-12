@@ -1,0 +1,6 @@
+{
+  "name": "AlgoStage — Visual DSA Mentor",
+  "description": "Interactive, visual-first Data Structures and Algorithms mentor featuring cartoon-like step-by-step animations, synchronized multi-language code highlighting, and beginner-friendly commentary.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
